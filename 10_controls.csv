@@ -1,0 +1,9 @@
+check_name,flagged_rows
+orphan_order_customer,0
+orphan_item_order,0
+orphan_item_product,0
+orphan_return_item,0
+nonpositive_item_quantity,0
+discount_outside_0_to_1,0
+negative_product_cost,0
+return_quantity_exceeds_sold,0
